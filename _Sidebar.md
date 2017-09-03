@@ -1,8 +1,6 @@
-## `archetypes v1.0.0`
-
 ### [![icon-home-25-image] Wiki Home][wiki-home-url]
 
-### APIs and SDKs
+### APIs and SDKs `(v1.0.0)`
 
 1. [`Party`][sdk-party-url]: an identifiable, addressable entity that may have a legal status and that normally has autonomous control over (at least some of) its actions.
 
