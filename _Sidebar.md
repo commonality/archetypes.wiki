@@ -13,10 +13,17 @@
 1. [HTTP Status Codes][ref-http-status-codes-url]
 1. [MDA Guide rev. 2.0][ref-mda-guide-url]
 
+### Product delivery roadmap
+
+1. [Epics][repo-epics-url] ("Projects")
+1. [MVPs][repo-mvps-url] ("Milestones")
+
 
 [icon-home-25-image]: ./img/img-home-25.png
 [ref-http-status-codes-url]: ./HTTP-Status-Codes
 [ref-mda-guide-url]: ./Ref:-MDA-Guide-rev.-2.0
+[repo-epics-url]: /commonality/archetypes/projects
+[repo-mvps-url]: /commonality/archetypes/milestones?direction=desc&sort=due_date&state=open
 [sdk-party-url]: ./Party-SDK
 [tools-swagger-codegen-servers-url]: ./Tools:-swagger-codegen-servers-compared
 [wiki-home-url]: ./Home
