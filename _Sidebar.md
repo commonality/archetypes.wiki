@@ -1,4 +1,4 @@
-## `commonality/archetypes v1.0.0`
+## `commonality / archetypes v1.0.0`
 
 ### [![icon-home-25-image] Wiki Home][wiki-home-url]
 
