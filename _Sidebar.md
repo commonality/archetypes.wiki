@@ -1,7 +1,14 @@
 ### [Home](./Home)
 
-[**SDKs**: `Party`](./Party-SDK)
+### SDKs
 
-[**Tools**: `swagger-codegen` servers compared](./Tools:-swagger-codegen-servers-compared)
+1. [**SDKs**: `Party`](./Party-SDK)
 
-[**Refs**: __MDA Guide rev. 2.0__](./Ref:-MDA-Guide-rev.-2.0)
+### Tools
+
+1. [`swagger-codegen`: servers compared](./Tools:-swagger-codegen-servers-compared)
+
+### References
+
+1. [HTTP Status Codes](./HTTP-Status-Codes)
+1. [MDA Guide rev. 2.0](./Ref:-MDA-Guide-rev.-2.0)
