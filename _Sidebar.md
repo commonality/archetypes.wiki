@@ -15,8 +15,8 @@
 
 ### Product delivery roadmap
 
-1. [Epics][repo-epics-url] ("Projects")
-1. [MVPs][repo-mvps-url] ("Milestones")
+1. [Epics][repo-epics-url] (all `archetypes` Projects)
+1. [MVPs][repo-mvps-url] (all `archetypes` Milestones)
 1. [Issues][repo-issues-url] (all, open)
     * [Features][repo-issues-feat-url] (open)
     * [Defects][repo-issues-defect-url] (open)
