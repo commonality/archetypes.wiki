@@ -1,3 +1,4 @@
+<a name="top"></a>
 > This page is created from HTTP status code information found at [ietf.org](http://www.ietf.org/assignments/http-status-codes/http-status-codes.xml) and [Wikipedia](http://en.wikipedia.org/wiki/HTTP_status_code).
 >
 > __:star: "Top 10" HTTP Status Code. More REST service-specific information is contained in the entry.__
@@ -98,6 +99,9 @@ Request received, continuing process.
 >
 > This class of status code indicates a provisional response, consisting only of the Status-Line and optional headers, and is terminated by an empty line. Since HTTP/1.0 did not define any 1xx status codes, servers must not send a 1xx response to an HTTP/1.0 client except under experimental conditions.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `100 Continue`
 
 The client SHOULD continue with its request. This interim response is used to inform the client that the initial part of the request has been received and has not yet been rejected by the server. The client SHOULD continue by sending the remainder of the request or, if the request has already been completed, ignore this response. The server MUST send a final response after the request has been completed. See section 8.2.3 for detailed discussion of the use and handling of this status code.
@@ -106,6 +110,9 @@ The client SHOULD continue with its request. This interim response is used to in
 >
 > This means that the server has received the request headers, and that the client should proceed to send the request body (in the case of a request for which a body needs to be sent; for example, a `POST` request). If the request body is large, sending it to a server when a request has already been rejected based upon inappropriate headers is inefficient. To have a server check if the request could be accepted based on the request's headers alone, a client must send Expect: 100-continue as a header in its initial request and check if a 100 Continue status code is received in response before continuing (or receive 417 Expectation Failed and not continue).
 
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `101 Switching Protocols`
 
@@ -117,6 +124,9 @@ The protocol SHOULD be switched only when it is advantageous to do so. For examp
 >
 > This means the requester has asked the server to switch protocols and the server is acknowledging that it will do so.
 
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `102 Processing (WebDAV)`
 
@@ -165,6 +175,9 @@ A 201 response MAY contain an `ETag` response header field indicating the curren
 > Successful creation occurred (via either `POST` or `PUT`). Set the Location header to contain a link to the newly-created resource (on `POST`). Response body content may or may not be present.
 
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `202 Accepted`
 
 The request has been accepted for processing, but the processing has not been completed. The request might or might not eventually be acted upon, as it might be disallowed when processing actually takes place. There is no facility for re-sending a status code from an asynchronous operation such as this.
@@ -175,6 +188,9 @@ The 202 response is intentionally non-committal. Its purpose is to allow a serve
 >
 > The request has been accepted for processing, but the processing has not been completed. The request might or might not eventually be acted upon, as it might be disallowed when processing actually takes place.
 
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `203 Non-Authoritative Information`
 
@@ -202,6 +218,9 @@ The 204 response MUST NOT include a message-body, and thus is always terminated 
 > Status when wrapped responses (e.g. JSEND) are not used and nothing is in the body (e.g. DELETE).
 
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `205 Reset Content`
 
 The server has fulfilled the request and the user agent SHOULD reset the document view which caused the request to be sent. This response is primarily intended to allow input for actions to take place via user input, followed by a clearing of the form in which the input is given so that the user can easily initiate another input action. The response MUST NOT include an entity.
@@ -210,6 +229,9 @@ The server has fulfilled the request and the user agent SHOULD reset the documen
 >
 > The server successfully processed the request, but is not returning any content. Unlike a 204 response, this response requires that the requester reset the document view.
 
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `206 Partial Content`
 
@@ -233,6 +255,9 @@ A cache that does not support the Range and Content-Range headers MUST NOT cache
 > The server is delivering only part of the resource due to a range header sent by the client. The range header is used by tools like wget to enable resuming of interrupted downloads, or split a download into multiple simultaneous streams.
 
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `207 Multi-Status (WebDAV)`
 
 The 207 (Multi-Status) status code provides status for multiple independent operations (see section 11 for more information).
@@ -242,6 +267,9 @@ The 207 (Multi-Status) status code provides status for multiple independent oper
 > The message body that follows is an XML message and can contain a number of separate response codes, depending on how many sub-requests were made.
 
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `208 Already Reported (WebDAV)`
 
 The 208 (Already Reported) status code can be used inside a DAV: propstat response element to avoid enumerating the internal members of multiple bindings to the same collection repeatedly.  For each binding to a collection inside the request's scope, only one will be reported with a 200 status, while subsequent DAV:response elements for all other bindings will use the 208 status, and no DAV:response elements for their descendants are included.
@@ -250,6 +278,9 @@ The 208 (Already Reported) status code can be used inside a DAV: propstat respon
 >
 > The members of a DAV binding have already been enumerated in a previous reply to this request, and are not being included again.
 
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `226 IM Used`
 
@@ -278,6 +309,9 @@ This class of status code indicates that further action needs to be taken by the
 > This class of status code indicates that further action needs to be taken by the user agent in order to fulfil the request. The action required may be carried out by the user agent without interaction with the user if and only if the method used in the second request is `GET` or `HEAD`. A user agent should not automatically redirect a request more than five times, since such redirections usually indicate an infinite loop.
 
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `300 Multiple Choices`
 
 The requested resource corresponds to any one of a set of representations, each with its own specific location, and agent- driven negotiation information (section 12) is being provided so that the user (or user agent) can select a preferred representation and redirect its request to that location.
@@ -290,6 +324,9 @@ If the server has a preferred choice of representation, it SHOULD include the sp
 >
 > Indicates multiple options for the resource that the client may follow. It, for instance, could be used to present different format options for video, list files with different extensions, or word sense disambiguation.
 
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `301 Moved Permanently`
 
@@ -306,6 +343,9 @@ If the 301 status code is received in response to a request other than `GET` or 
 > This and all future requests should be directed to the given URI.
 
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `302 Found`
 
 The requested resource resides temporarily under a different URI. Since the redirection might be altered on occasion, the client SHOULD continue to use the Request-URI for future requests. This response is only cacheable if indicated by a `Cache-Control` or `Expires` header field.
@@ -320,6 +360,9 @@ If the 302 status code is received in response to a request other than `GET` or 
 >
 > This is an example of industry practice contradicting the standard.`2` The HTTP/1.0 specification (RFC 1945) required the client to perform a temporary redirect (the original describing phrase was "Moved Temporarily"), but popular browsers implemented 302 with the functionality of a 303 See Other. Therefore, HTTP/1.1 added status codes 303 and 307 to distinguish between the two behaviours. However, some Web applications and frameworks use the 302 status code as if it were the 303.
 
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `303 See Other`
 
@@ -362,6 +405,9 @@ If a cache uses a received 304 response to update a cache entry, the cache MUST 
 > Used for conditional `GET` calls to reduce band-width usage. If used, must set the Date, `Content-Location`, `ETag` headers to what they would have been on a regular `GET` call.  There must be no body on the response.
 
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `305 Use Proxy`
 
 The requested resource MUST be accessed through the proxy given by the Location field. The Location field gives the URI of the proxy. The recipient is expected to repeat this single request via the proxy. 305 responses MUST only be generated by origin servers.
@@ -373,6 +419,9 @@ The requested resource MUST be accessed through the proxy given by the Location 
 > Many HTTP clients (such as Mozilla and Internet Explorer) do not correctly handle responses with this status code, primarily for security reasons.
 
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `306 (Unused)`
 
 The 306 status code was used in a previous version of the specification, is no longer used, and the code is reserved.
@@ -381,6 +430,9 @@ The 306 status code was used in a previous version of the specification, is no l
 >
 > No longer used. Originally meant "Subsequent requests should use the specified proxy."
 
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `307 Temporary Redirect`
 
@@ -394,6 +446,9 @@ If the 307 status code is received in response to a request other than `GET` or 
 >
 > In this case, the request should be repeated with another URI; however, future requests can still use the original URI. In contrast to 302, the request method should not be changed when reissuing the original request. For instance, a `POST` request must be repeated using another `POST` request.
 
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `308 Permanent Redirect (experimental)`
 
@@ -431,6 +486,9 @@ The request requires user authentication. The response MUST include a WWW-Authen
 >
 > Error code response for missing or invalid authentication token.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `402 Payment Required`
 
 This code is reserved for future use.
@@ -459,6 +517,9 @@ The server has not found anything matching the Request-URI. No indication is giv
 >
 > Used when the requested resource is not found, whether it doesn't exist or if there was a 401 or 403 that, for security reasons, the service wants to mask.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `405 Method Not Allowed`
 
 The method specified in the Request-Line is not allowed for the resource identified by the Request-URI. The response MUST include an Allow header containing a list of valid methods for the requested resource.
@@ -466,6 +527,9 @@ The method specified in the Request-Line is not allowed for the resource identif
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > A request was made of a resource using a request method not supported by that resource; for example, using `GET` on a form which requires data to be presented via `POST`, or using `PUT` on a read-only resource.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `406 Not Acceptable`
 
@@ -481,6 +545,9 @@ If the response could be unacceptable, a user agent SHOULD temporarily stop rece
 >
 > The requested resource is only capable of generating content not acceptable according to the Accept headers sent in the request.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `407 Proxy Authentication Required`
 
 This code is similar to 401 (Unauthorized), but indicates that the client must first authenticate itself with the proxy. The proxy MUST return a Proxy-Authenticate header field (section 14.33) containing a challenge applicable to the proxy for the requested resource. The client MAY repeat the request with a suitable Proxy-Authorization header field (section 14.34). HTTP access authentication is explained in "HTTP Authentication: Basic and Digest Access Authentication".
@@ -488,6 +555,9 @@ This code is similar to 401 (Unauthorized), but indicates that the client must f
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > The client must first authenticate itself with the proxy.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `408 Request Timeout`
 
@@ -509,6 +579,9 @@ Conflicts are most likely to occur in response to a `PUT` request. For example, 
 >
 > Whenever a resource conflict would be caused by fulfilling the request. Duplicate entries and deleting root objects when cascade-delete is not supported are a couple of examples.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `410 Gone`
 
 The requested resource is no longer available at the server and no forwarding address is known. This condition is expected to be considered permanent. Clients with link editing capabilities SHOULD delete references to the Request-URI after user approval. If the server does not know, or has no facility to determine, whether or not the condition is permanent, the status code 404 (Not Found) SHOULD be used instead. This response is cacheable unless indicated otherwise.
@@ -519,6 +592,9 @@ The 410 response is primarily intended to assist the task of web maintenance by 
 >
 > Indicates that the resource requested is no longer available and will not be available again. This should be used when a resource has been intentionally removed and the resource should be purged. Upon receiving a 410 status code, the client should not request the resource again in the future. Clients such as search engines should remove the resource from their indices. Most use cases do not require clients and search engines to purge the resource, and a "404 Not Found" may be used instead.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `411 Length Required`
 
 The server refuses to accept the request without a defined Content- Length. The client MAY repeat the request if it adds a valid Content-Length header field containing the length of the message-body in the request message.
@@ -527,6 +603,9 @@ The server refuses to accept the request without a defined Content- Length. The 
 >
 > The request did not specify the length of its content, which is required by the requested resource.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `412 Precondition Failed`
 
 The precondition given in one or more of the request-header fields evaluated to false when it was tested on the server. This response code allows the client to place preconditions on the current resource metainformation (header field data) and thus prevent the requested method from being applied to a resource other than the one intended.
@@ -534,6 +613,9 @@ The precondition given in one or more of the request-header fields evaluated to 
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > The server does not meet one of the preconditions that the requester put on the request.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `413 Request Entity Too Large`
 
@@ -545,6 +627,9 @@ If the condition is temporary, the server SHOULD include a Retry- After header f
 >
 > The request is larger than the server is willing or able to process.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `414 Request-URI Too Long`
 
 The server is refusing to service the request because the Request-URI is longer than the server is willing to interpret. This rare condition is only likely to occur when a client has improperly converted a `POST` request to a `GET` request with long query information, when the client has descended into a URI "black hole" of redirection (e.g., a redirected URI prefix that points to a suffix of itself), or when the server is under attack by a client attempting to exploit security holes present in some servers using fixed-length buffers for reading or manipulating the Request-URI.
@@ -553,6 +638,9 @@ The server is refusing to service the request because the Request-URI is longer 
 >
 > The URI provided was too long for the server to process.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `415 Unsupported Media Type`
 
 The server is refusing to service the request because the entity of the request is in a format not supported by the requested resource for the requested method.
@@ -560,6 +648,9 @@ The server is refusing to service the request because the entity of the request 
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > The request entity has a media type which the server or resource does not support. For example, the client uploads an image as image/svg+xml, but the server requires that images use a different format.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `416 Requested Range Not Satisfiable`
 
@@ -571,6 +662,9 @@ When this status code is returned for a byte-range request, the response SHOULD 
 >
 > The client has asked for a portion of the file, but the server cannot supply that portion. For example, if the client asked for a part of the file that lies beyond the end of the file.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `417 Expectation Failed`
 >
 > The expectation given in an Expect request-header field (see section 14.20) could not be met by this server, or, if the server is a proxy, the server has unambiguous evidence that the request could not be met by the next-hop server.
@@ -579,17 +673,26 @@ When this status code is returned for a byte-range request, the response SHOULD 
 >
 > The server cannot meet the requirements of the Expect request-header field.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `418 I'm a teapot (RFC 2324)`
 
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > This code was defined in 1998 as one of the traditional IETF April Fools' jokes, in RFC 2324, Hyper Text Coffee Pot Control Protocol, and is not expected to be implemented by actual HTTP servers. However, known implementations do exist. An Nginx HTTP server uses this code to simulate goto-like behaviour in its configuration.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `420 Enhance Your Calm (Twitter)`
 >
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > Returned by the Twitter Search and Trends API when the client is being rate limited. The text is a quote from 'Demolition Man' and the '420' code is likely a reference to this number's association with marijuana. Other services may wish to implement the 429 Too Many Requests response code instead.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `422 Unprocessable Entity (WebDAV)`
 
@@ -599,6 +702,9 @@ The 422 (Unprocessable Entity) status code means the server understands the cont
 >
 > The request was well-formed but was unable to be followed due to semantic errors.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `423 Locked (WebDAV)`
 
 The 423 (Locked) status code means the source or destination resource of a method is locked.  This response SHOULD contain an appropriate precondition or postcondition code, such as 'lock-token-submitted' or 'no-conflicting-lock'.
@@ -606,6 +712,9 @@ The 423 (Locked) status code means the source or destination resource of a metho
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > The resource that is being accessed is locked.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `424 Failed Dependency (WebDAV)`
 
@@ -615,6 +724,9 @@ The 424 (Failed Dependency) status code means that the method could not be perfo
 >
 > The request failed due to failure of a previous request (e.g. a PROPPATCH).
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `425 Reserved for WebDAV`
 
 Slein, J., Whitehead, E.J., et al., "WebDAV Advanced Collections Protocol",  Work In Progress.
@@ -623,6 +735,9 @@ Slein, J., Whitehead, E.J., et al., "WebDAV Advanced Collections Protocol",  Wor
 >
 > Defined in drafts of "WebDAV Advanced Collections Protocol", but not present in "Web Distributed Authoring and Versioning (WebDAV) Ordered Collections Protocol".
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `426 Upgrade Required`
 
 Reliable, interoperable negotiation of Upgrade features requires an unambiguous failure signal. The 426 Upgrade Required status code allows a server to definitively state the precise protocol extensions a given resource must be served with.
@@ -630,6 +745,9 @@ Reliable, interoperable negotiation of Upgrade features requires an unambiguous 
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > The client should switch to a different protocol such as TLS/1.0.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `428 Precondition Required`
 
@@ -645,6 +763,9 @@ The 428 status code is optional; clients cannot rely upon its use to prevent "lo
 >
 > The origin server requires the request to be conditional. Intended to prevent "the "lost update" problem, where a client GETs a resource's state, modifies it, and PUTs it back to the server, when meanwhile a third party has modified the state on the server, leading to a conflict.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `429 Too Many Requests`
 
 The 429 status code indicates that the user has sent too many requests in a given amount of time ("rate limiting").
@@ -659,6 +780,9 @@ Therefore, servers are not required to use the 429 status code; when limiting re
 >
 > The user has sent too many requests in a given amount of time. Intended for use with rate limiting schemes.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `431 Request Header Fields Too Large`
 
 The 431 status code indicates that the server is unwilling to process the request because its header fields are too large.  The request MAY be resubmitted after reducing the size of the request header fields.
@@ -671,11 +795,17 @@ Servers are not required to use the 431 status code; when under attack, it may b
 >
 > The server is unwilling to process the request because either an individual header field, or all the header fields collectively, are too large.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `444 No Response (Nginx)`
 
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > An Nginx HTTP server extension. The server returns no information to the client and closes the connection (useful as a deterrent for malware).
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `449 Retry With (Microsoft)`
 
@@ -683,17 +813,26 @@ Servers are not required to use the 431 status code; when under attack, it may b
 >
 > A Microsoft extension. The request should be retried after performing the appropriate action.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `450 Blocked by Windows Parental Controls (Microsoft)`
 
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > A Microsoft extension. This error is given when Windows Parental Controls are turned on and are blocking access to the given webpage.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `451 Unavailable For Legal Reasons`
 
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > Intended to be used when resource access is denied for legal reasons, e.g. censorship or government-mandated blocked access. A reference to the 1953 dystopian novel Fahrenheit 451, where books are outlawed, and the autoignition temperature of paper, 451°F.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `499 Client Closed Request (Nginx)`
 
@@ -721,6 +860,9 @@ The server encountered an unexpected condition which prevented it from fulfillin
 >
 > The general catch-all error when the server-side throws an exception.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `501 Not Implemented`
 
 The server does not support the functionality required to fulfill the request. This is the appropriate response when the server does not recognize the request method and is not capable of supporting it for any resource.
@@ -729,6 +871,9 @@ The server does not support the functionality required to fulfill the request. T
 >
 > The server either does not recognise the request method, or it lacks the ability to fulfill the request.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `502 Bad Gateway`
 
 The server, while acting as a gateway or proxy, received an invalid response from the upstream server it accessed in attempting to fulfill the request.
@@ -736,6 +881,9 @@ The server, while acting as a gateway or proxy, received an invalid response fro
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > The server was acting as a gateway or proxy and received an invalid response from the upstream server.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `503 Service Unavailable`
 
@@ -747,6 +895,9 @@ The server is currently unable to handle the request due to a temporary overload
 >
 > The server is currently unavailable (because it is overloaded or down for maintenance). Generally, this is a temporary state.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `504 Gateway Timeout`
 
 The server, while acting as a gateway or proxy, did not receive a timely response from the upstream server specified by the URI (e.g. HTTP, FTP, LDAP) or some other auxiliary server (e.g. DNS) it needed to access in attempting to complete the request.
@@ -757,6 +908,9 @@ The server, while acting as a gateway or proxy, did not receive a timely respons
 >
 > The server was acting as a gateway or proxy and did not receive a timely response from the upstream server.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `505 HTTP Version Not Supported`
 
 The server does not support, or refuses to support, the HTTP protocol version that was used in the request message. The server is indicating that it is unable or unwilling to complete the request using the same major version as the client, as described in section 3.1, other than with this error message. The response SHOULD contain an entity describing why that version is not supported and what other protocols are supported by that server.
@@ -764,6 +918,9 @@ The server does not support, or refuses to support, the HTTP protocol version th
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > The server does not support the HTTP protocol version used in the request.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `506 Variant Also Negotiates (Experimental)`
 
@@ -773,6 +930,9 @@ The 506 status code indicates that the server has an internal configuration erro
 >
 > Transparent content negotiation for the request results in a circular reference.
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `507 Insufficient Storage (WebDAV)`
 
 The 507 (Insufficient Storage) status code means the method could not be performed on the resource because the server is unable to store the representation needed to successfully complete the request.  This condition is considered to be temporary.  If the request that received this status code was the result of a user action, the request MUST NOT be repeated until it is requested by a separate user action.
@@ -780,6 +940,9 @@ The 507 (Insufficient Storage) status code means the method could not be perform
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > The server is unable to store the representation needed to complete the request.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `508 Loop Detected (WebDAV)`
 
@@ -789,11 +952,17 @@ The 508 (Loop Detected) status code indicates that the server terminated an oper
 >
 > The server detected an infinite loop while processing the request (sent in lieu of 208).
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `509 Bandwidth Limit Exceeded (Apache)`
 
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > This status code, while used by many servers, is not specified in any RFCs.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `510 Not Extended`
 
@@ -804,6 +973,9 @@ If the 510 response contains information about extensions that were not present 
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > Further extensions to the request are required for the server to fulfill it.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `511 Network Authentication Required`
 
@@ -833,11 +1005,17 @@ Also, note that captive portals using this status code on an SSL or TLS connecti
 >
 > The client needs to authenticate to gain network access. Intended for use by intercepting proxies used to control access to the network (e.g., "captive portals" used to require agreement to Terms of Service before granting full Internet access via a Wi-Fi hotspot).
 
+
+[:arrow_up: Table of contents](#top)
+
 ### `598 Network read timeout error`
 
 > __![Wikipedia icon][icon-wikipedia-image] Wikipedia definition:__
 >
 > This status code is not specified in any RFCs, but is used by some HTTP proxies to signal a network read timeout behind the proxy to a client in front of the proxy.
+
+
+[:arrow_up: Table of contents](#top)
 
 ### `599 Network connect timeout error`
 
