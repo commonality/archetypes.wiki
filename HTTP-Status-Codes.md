@@ -219,8 +219,8 @@ The response MUST include the following header fields:
 
 * Either a Content-Range header field (section 14.16) indicating the range included with this response, or a multipart/byteranges Content-Type including Content-Range fields for each part. If a Content-Length header field is present in the response, its value MUST match the actual number of OCTETs transmitted in the message-body.
 * Date
-* `ETag` and/or Content-Location, if the header would have been sent in a 200 response to the same request
-* Expires, Cache-Control, and/or Vary, if the field-value might differ from that sent in any previous response for the same variant
+* `ETag` and/or `Content-Location`, if the header would have been sent in a 200 response to the same request
+* `Expires`, `Cache-Control`, and/or Vary, if the field-value might differ from that sent in any previous response for the same variant
 
 If the 206 response is the result of an If-Range request that used a strong cache validator (see section 13.3.3), the response SHOULD NOT include other entity-headers. If the response is the result of an If-Range request that used a weak validator, the response MUST NOT include other entity-headers; this prevents inconsistencies between cached entity-bodies and updated headers. Otherwise, the response MUST include all of the entity-headers that would have been returned with a 200 (OK) response to the same request.
 
@@ -257,7 +257,7 @@ The server has fulfilled a `GET` request for the resource, and the response is a
 
 The request MUST have included an A-IM header field listing at least one instance-manipulation.  The response MUST include an Etag header field giving the entity tag of the current instance.
 
-A response received with a status code of 226 MAY be stored by a cache and used in reply to a subsequent request, subject to the HTTP expiration mechanism and any Cache-Control headers, and to the requirements in section 10.6.
+A response received with a status code of 226 MAY be stored by a cache and used in reply to a subsequent request, subject to the HTTP expiration mechanism and any `Cache-Control` headers, and to the requirements in section 10.6.
 
 A response received with a status code of 226 MAY be used by a cache, in conjunction with a cache entry for the base instance, to create a cache entry for the current instance.
 
@@ -308,7 +308,7 @@ If the 301 status code is received in response to a request other than `GET` or 
 
 ### `302 Found`
 
-The requested resource resides temporarily under a different URI. Since the redirection might be altered on occasion, the client SHOULD continue to use the Request-URI for future requests. This response is only cacheable if indicated by a Cache-Control or Expires header field.
+The requested resource resides temporarily under a different URI. Since the redirection might be altered on occasion, the client SHOULD continue to use the Request-URI for future requests. This response is only cacheable if indicated by a `Cache-Control` or `Expires` header field.
 
 The temporary URI SHOULD be given by the Location field in the response. Unless the request method was `HEAD`, the entity of the response SHOULD contain a short hypertext note with a hyperlink to the new URI(s).
 
@@ -346,8 +346,8 @@ The response MUST include the following header fields:
 
 If a clockless origin server obeys these rules, and proxies and clients add their own Date to any response received without one (as already specified by `RFC 2068`, section 14.19), caches will operate correctly.
 
-* `ETag` and/or Content-Location, if the header would have been sent in a 200 response to the same request
-* Expires, Cache-Control, and/or Vary, if the field-value might differ from that sent in any previous response for the same variant
+* `ETag` and/or `Content-Location`, if the header would have been sent in a 200 response to the same request
+* `Expires`, `Cache-Control`, and/or Vary, if the field-value might differ from that sent in any previous response for the same variant
 
 If the conditional `GET` used a strong cache validator (see section 13.3.3), the response SHOULD NOT include other entity-headers. Otherwise (i.e., the conditional `GET` used a weak validator), the response MUST NOT include other entity-headers; this prevents inconsistencies between cached entity-bodies and updated headers.
 
@@ -359,7 +359,7 @@ If a cache uses a received 304 response to update a cache entry, the cache MUST 
 >
 > Indicates the resource has not been modified since last requested. Typically, the HTTP client provides a header like the If-Modified-Since header to provide a time against which to compare. Using this saves bandwidth and reprocessing on both the server and client, as only the header data must be sent and received in comparison to the entirety of the page being re-processed by the server, then sent again using more bandwidth of the server and client.
 >
-> Used for conditional `GET` calls to reduce band-width usage. If used, must set the Date, Content-Location, `ETag` headers to what they would have been on a regular `GET` call.  There must be no body on the response.
+> Used for conditional `GET` calls to reduce band-width usage. If used, must set the Date, `Content-Location`, `ETag` headers to what they would have been on a regular `GET` call.  There must be no body on the response.
 
 
 ### `305 Use Proxy`
@@ -384,7 +384,7 @@ The 306 status code was used in a previous version of the specification, is no l
 
 ### `307 Temporary Redirect`
 
-The requested resource resides temporarily under a different URI. Since the redirection MAY be altered on occasion, the client SHOULD continue to use the Request-URI for future requests. This response is only cacheable if indicated by a Cache-Control or Expires header field.
+The requested resource resides temporarily under a different URI. Since the redirection MAY be altered on occasion, the client SHOULD continue to use the Request-URI for future requests. This response is only cacheable if indicated by a `Cache-Control` or `Expires` header field.
 
 The temporary URI SHOULD be given by the Location field in the response. Unless the request method was `HEAD`, the entity of the response SHOULD contain a short hypertext note with a hyperlink to the new URI(s) , since many pre-HTTP/1.1 user agents do not understand the 307 status. Therefore, the note SHOULD contain the information necessary for a user to repeat the original request on the new URI.
 
