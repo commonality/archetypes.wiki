@@ -1,5 +1,3 @@
-# What Is REST?
-
 [:arrow_left: Home](../index.md)
 |
 [Quick Tips :arrow_right:](restquicktips.md)
