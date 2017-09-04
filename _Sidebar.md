@@ -12,6 +12,7 @@
 
 1. [HTTP Status Codes][ref-http-status-codes-url]
 1. [MDA Guide rev. 2.0][ref-mda-guide-url]
+1. [REST Tutorial][ref-rest-tutorial-url]
 
 ### Product delivery roadmap
 
@@ -25,6 +26,7 @@
 [icon-home-25-image]: ./img/img-home-25.png
 [ref-http-status-codes-url]: ./HTTP-Status-Codes
 [ref-mda-guide-url]: ./Ref:-MDA-Guide-rev.-2.0
+[ref-rest-tutorial-url]: ./What-is-REST?
 [repo-epics-url]: /commonality/archetypes/projects
 [repo-issues-url]: /commonality/archetypes/issues
 [repo-issues-feat-url]: /commonality/archetypes/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+Feature%22
