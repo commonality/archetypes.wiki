@@ -1,8 +1,8 @@
-> Whether it's technically RESTful or not (according to the six constraints mentioned previously), here are a few recommended REST-like concepts. These six quick tips will result in better, more usable services.
-
 [:arrow_left: What is REST?](What-is-REST%3F)
 |
 [HTTP Methods :arrow_right:](HTTP-Methods)
+
+> Whether it's technically RESTful or not (according to the six constraints mentioned previously), here are a few recommended REST-like concepts. These six quick tips will result in better, more usable services.
 
 ## Table of Contents
 
