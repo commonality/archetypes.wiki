@@ -1,9 +1,9 @@
+[:arrow_left: Idempotence](./Idempotence)
+
 <a name="top"></a>
 > This page is created from HTTP status code information found at [ietf.org](http://www.ietf.org/assignments/http-status-codes/http-status-codes.xml) and [Wikipedia](http://en.wikipedia.org/wiki/HTTP_status_code).
 >
 > __:star: "Top 10" HTTP Status Code. More REST service-specific information is contained in the entry.__
-
-[:arrow_left: Idempotence](./Idempotence)
 
 ## Table of contents
 <!-- toc -->
