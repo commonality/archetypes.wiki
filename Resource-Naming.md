@@ -1,6 +1,6 @@
 [:arrow_left: HTTP Methods](HTTP-Methods)
 |
-[Idempotence :arrow_right:](Idempotency)
+[Idempotence :arrow_right:](Idempotence)
 
 ## Table of Contents
 
@@ -220,7 +220,7 @@ Again, no ID for the configuration and no POST verb usage. Although, I'm sure th
 
 [:arrow_left: HTTP Methods](HTTP-Methods)
 |
-[Idempotence :arrow_right:](Idempotency)
+[Idempotence :arrow_right:](Idempotence)
 
 * * *
 
