@@ -1,6 +1,6 @@
 > The REST architectural style describes six constraints.  These constraints, applied to the architecture, were originally communicated by Roy Fielding in his doctoral dissertation (see http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) and defines the basis of RESTful-style.
 
-[Quick Tips :arrow_right:](restquicktips.md)
+[REST Quick Tips :arrow_right:](REST-Quick-Tips.md)
 
 ## Table of Contents
 
@@ -76,7 +76,7 @@ Complying with these constraints, and thus conforming to the REST architectural 
 
 **NOTE:** The only optional constraint of REST architecture is code on demand. If a service violates any other constraint, it cannot strictly be referred to as RESTful.
 
-[Quick Tips :arrow_right:](restquicktips.md)
+[REST Quick Tips :arrow_right:](REST-Quick-Tips.md)
 
 ---
 
