@@ -1,28 +1,49 @@
 # What Is REST?
 
+[:arrow_left: Home](../index.md)
+|
 [Quick Tips :arrow_right:](restquicktips.md)
 
-The REST architectural style describes six constraints.  These constraints, applied to the architecture, were originally communicated by Roy Fielding in his doctoral dissertation (see [http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)) and defines the basis of RESTful-style.
+## Table of Contents
 
-**The six constraints are: (click the constraint to read more)**
+<!-- toc -->
 
-## Uniform Interface
+- [Uniform Interface](#uniform-interface)
+  * [Resource-Based](#resource-based)
+  * [Manipulation of Resources Through Representations](#manipulation-of-resources-through-representations)
+  * [Self-descriptive Messages](#self-descriptive-messages)
+  * [Hypermedia as the Engine of Application State (HATEOAS)](#hypermedia-as-the-engine-of-application-state-hateoas)
+- [Stateless](#stateless)
+- [Cacheable](#cacheable)
+- [Client-Server](#client-server)
+- [Layered System](#layered-system)
+- [[Code on Demand (optional)]](#code-on-demand-optional)
+
+<!-- tocstop -->
+
+<!-- tocend -->
+
+
+The REST architectural style describes six constraints.  These constraints, applied to the architecture, were originally communicated by Roy Fielding in his doctoral dissertation (see http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) and defines the basis of RESTful-style.
+
+
+## 1. Uniform Interface
 
 The uniform interface constraint defines the interface between clients and servers.  It simplifies and decouples the architecture, which enables each part to evolve independently. The four guiding principles of the uniform interface are:
 
- ### Resource-Based
+ ### 1.1. Resource-Based
 
 Individual resources are identified in requests using URIs as resource identifiers. The resources themselves are conceptually separate from the representations that are returned to the client. For example, the server does not send its database, but rather, some HTML, XML or JSON that represents some database records expressed, for instance, in Finnish and encoded in UTF-8, depending on the details of the request and the server implementation.
 
-### Manipulation of Resources Through Representations
+### 1.2. Manipulation of Resources Through Representations
 
 When a client holds a representation of a resource, including any metadata attached, it has enough information to modify or delete the resource on the server, provided it has permission to do so.
 
-### Self-descriptive Messages
+### 1.3. Self-descriptive Messages
 
 Each message includes enough information to describe how to process the message. For example, which parser to invoke may be specified by an Internet media type (previously known as a MIME type). Responses also explicitly indicate their cache-ability.
 
-### Hypermedia as the Engine of Application State (HATEOAS)
+### 1.4. Hypermedia as the Engine of Application State (HATEOAS)
 
 Clients deliver state via body contents, query-string parameters, request headers and the requested URI (the resource name).  Services deliver state to clients via body content, response codes, and response headers.  This is technically referred-to as hypermedia (or hyperlinks within hypertext).
 
@@ -31,7 +52,7 @@ Aside from the description above, HATEOS also means that, where necessary, links
 The uniform interface that any REST services must provide is fundamental to its design.
 
 
-## Stateless
+## 2. Stateless
 
 As REST is an acronym for REpresentational State Transfer, statelessness is key.  Essentially, what this means is that the necessary state to handle the request is contained within the request itself, whether as part of the URI, query-string parameters, body, or headers.  The URI uniquely identifies the resource and the body contains the state (or state change) of that resource.  Then after the server does it's processing, the appropriate state, or the piece(s) of state that matter, are communicated back to the client via headers, status and response body.
 
@@ -41,19 +62,19 @@ So what's the difference between state and a resource?  State, or application st
 
 Ever had back-button issues with a web application where it went AWOL at a certain point because it expected you to do things in a certain order?  That's because it violated the statelessness principle. There are cases that don't honor the statelessness principle, such as three-legged OAuth, API call rate limiting, etc.  However, make every effort to ensure that application state doesn't span multiple requests of your service(s).
 
-## [Cacheable](#)
+## 3. Cacheable
 
 As on the World Wide Web, clients can cache responses. Responses must therefore, implicitly or explicitly, define themselves as cacheable, or not, to prevent clients reusing stale or inappropriate data in response to further requests. Well-managed caching partially or completely eliminates some client–server interactions, further improving scalability and performance.
 
-## [Client-Server](#)
+## 4. Client-Server
 
 The uniform interface separates clients from servers. This separation of concerns means that, for example, clients are not concerned with data storage, which remains internal to each server, so that the portability of client code is improved. Servers are not concerned with the user interface or user state, so that servers can be simpler and more scalable. Servers and clients may also be replaced and developed independently, as long as the interface is not altered.
 
-## [Layered System](#)
+## 5. Layered System
 
 A client cannot ordinarily tell whether it is connected directly to the end server, or to an intermediary along the way. Intermediary servers may improve system scalability by enabling load-balancing and by providing shared caches. Layers may also enforce security policies.
 
-## [Code on Demand (optional)]
+## 6. Code on Demand (optional)
 
 Servers are able to temporarily extend or customize the functionality of a client by transferring logic to it that it can execute. Examples of this may include compiled components such as Java applets and client-side scripts such as JavaScript.
 
@@ -61,11 +82,12 @@ Complying with these constraints, and thus conforming to the REST architectural 
 
 **NOTE:** The only optional constraint of REST architecture is code on demand. If a service violates any other constraint, it cannot strictly be referred to as RESTful.
 
-[Quick Tips :arrow_right:](restquicktips.md)
-
 ---
 
 [![Creative Commons License](http://i.creativecommons.org/l/by-sa/4.0/88x31.png)](http://creativecommons.org/licenses/by-sa/4.0/)
 This work by [RestApiTutorial.com](http://www.restapitutorial.com/) is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
 
 ---
+
+
+[dissertation-url]: http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
