@@ -3,6 +3,8 @@
 >
 > __:star: "Top 10" HTTP Status Code. More REST service-specific information is contained in the entry.__
 
+[:arrow_left: Idempotence](./Idempotence)
+
 ## Table of contents
 <!-- toc -->
 
@@ -100,7 +102,7 @@ Request received, continuing process.
 > This class of status code indicates a provisional response, consisting only of the Status-Line and optional headers, and is terminated by an empty line. Since HTTP/1.0 did not define any 1xx status codes, servers must not send a 1xx response to an HTTP/1.0 client except under experimental conditions.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `100 Continue`
 
@@ -112,7 +114,7 @@ The client SHOULD continue with its request. This interim response is used to in
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `101 Switching Protocols`
 
@@ -126,7 +128,7 @@ The protocol SHOULD be switched only when it is advantageous to do so. For examp
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `102 Processing (WebDAV)`
 
@@ -176,7 +178,7 @@ A 201 response MAY contain an `ETag` response header field indicating the curren
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `202 Accepted`
 
@@ -190,7 +192,7 @@ The 202 response is intentionally non-committal. Its purpose is to allow a serve
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `203 Non-Authoritative Information`
 
@@ -219,7 +221,7 @@ The 204 response MUST NOT include a message-body, and thus is always terminated 
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `205 Reset Content`
 
@@ -231,7 +233,7 @@ The server has fulfilled the request and the user agent SHOULD reset the documen
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `206 Partial Content`
 
@@ -256,7 +258,7 @@ A cache that does not support the Range and Content-Range headers MUST NOT cache
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `207 Multi-Status (WebDAV)`
 
@@ -268,7 +270,7 @@ The 207 (Multi-Status) status code provides status for multiple independent oper
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `208 Already Reported (WebDAV)`
 
@@ -280,7 +282,7 @@ The 208 (Already Reported) status code can be used inside a DAV: propstat respon
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `226 IM Used`
 
@@ -310,7 +312,7 @@ This class of status code indicates that further action needs to be taken by the
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `300 Multiple Choices`
 
@@ -326,7 +328,7 @@ If the server has a preferred choice of representation, it SHOULD include the sp
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `301 Moved Permanently`
 
@@ -344,7 +346,7 @@ If the 301 status code is received in response to a request other than `GET` or 
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `302 Found`
 
@@ -362,7 +364,7 @@ If the 302 status code is received in response to a request other than `GET` or 
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `303 See Other`
 
@@ -406,7 +408,7 @@ If a cache uses a received 304 response to update a cache entry, the cache MUST 
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `305 Use Proxy`
 
@@ -420,7 +422,7 @@ The requested resource MUST be accessed through the proxy given by the Location 
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `306 (Unused)`
 
@@ -432,7 +434,7 @@ The 306 status code was used in a previous version of the specification, is no l
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `307 Temporary Redirect`
 
@@ -448,7 +450,7 @@ If the 307 status code is received in response to a request other than `GET` or 
 
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `308 Permanent Redirect (experimental)`
 
@@ -487,7 +489,7 @@ The request requires user authentication. The response MUST include a WWW-Authen
 > Error code response for missing or invalid authentication token.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `402 Payment Required`
 
@@ -518,7 +520,7 @@ The server has not found anything matching the Request-URI. No indication is giv
 > Used when the requested resource is not found, whether it doesn't exist or if there was a 401 or 403 that, for security reasons, the service wants to mask.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `405 Method Not Allowed`
 
@@ -529,7 +531,7 @@ The method specified in the Request-Line is not allowed for the resource identif
 > A request was made of a resource using a request method not supported by that resource; for example, using `GET` on a form which requires data to be presented via `POST`, or using `PUT` on a read-only resource.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `406 Not Acceptable`
 
@@ -546,7 +548,7 @@ If the response could be unacceptable, a user agent SHOULD temporarily stop rece
 > The requested resource is only capable of generating content not acceptable according to the Accept headers sent in the request.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `407 Proxy Authentication Required`
 
@@ -557,7 +559,7 @@ This code is similar to 401 (Unauthorized), but indicates that the client must f
 > The client must first authenticate itself with the proxy.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `408 Request Timeout`
 
@@ -580,7 +582,7 @@ Conflicts are most likely to occur in response to a `PUT` request. For example, 
 > Whenever a resource conflict would be caused by fulfilling the request. Duplicate entries and deleting root objects when cascade-delete is not supported are a couple of examples.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `410 Gone`
 
@@ -593,7 +595,7 @@ The 410 response is primarily intended to assist the task of web maintenance by 
 > Indicates that the resource requested is no longer available and will not be available again. This should be used when a resource has been intentionally removed and the resource should be purged. Upon receiving a 410 status code, the client should not request the resource again in the future. Clients such as search engines should remove the resource from their indices. Most use cases do not require clients and search engines to purge the resource, and a "404 Not Found" may be used instead.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `411 Length Required`
 
@@ -604,7 +606,7 @@ The server refuses to accept the request without a defined Content- Length. The 
 > The request did not specify the length of its content, which is required by the requested resource.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `412 Precondition Failed`
 
@@ -615,7 +617,7 @@ The precondition given in one or more of the request-header fields evaluated to 
 > The server does not meet one of the preconditions that the requester put on the request.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `413 Request Entity Too Large`
 
@@ -628,7 +630,7 @@ If the condition is temporary, the server SHOULD include a Retry- After header f
 > The request is larger than the server is willing or able to process.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `414 Request-URI Too Long`
 
@@ -639,7 +641,7 @@ The server is refusing to service the request because the Request-URI is longer 
 > The URI provided was too long for the server to process.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `415 Unsupported Media Type`
 
@@ -650,7 +652,7 @@ The server is refusing to service the request because the entity of the request 
 > The request entity has a media type which the server or resource does not support. For example, the client uploads an image as image/svg+xml, but the server requires that images use a different format.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `416 Requested Range Not Satisfiable`
 
@@ -663,7 +665,7 @@ When this status code is returned for a byte-range request, the response SHOULD 
 > The client has asked for a portion of the file, but the server cannot supply that portion. For example, if the client asked for a part of the file that lies beyond the end of the file.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `417 Expectation Failed`
 >
@@ -674,7 +676,7 @@ When this status code is returned for a byte-range request, the response SHOULD 
 > The server cannot meet the requirements of the Expect request-header field.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `418 I'm a teapot (RFC 2324)`
 
@@ -683,7 +685,7 @@ When this status code is returned for a byte-range request, the response SHOULD 
 > This code was defined in 1998 as one of the traditional IETF April Fools' jokes, in RFC 2324, Hyper Text Coffee Pot Control Protocol, and is not expected to be implemented by actual HTTP servers. However, known implementations do exist. An Nginx HTTP server uses this code to simulate goto-like behaviour in its configuration.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `420 Enhance Your Calm (Twitter)`
 >
@@ -692,7 +694,7 @@ When this status code is returned for a byte-range request, the response SHOULD 
 > Returned by the Twitter Search and Trends API when the client is being rate limited. The text is a quote from 'Demolition Man' and the '420' code is likely a reference to this number's association with marijuana. Other services may wish to implement the 429 Too Many Requests response code instead.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `422 Unprocessable Entity (WebDAV)`
 
@@ -703,7 +705,7 @@ The 422 (Unprocessable Entity) status code means the server understands the cont
 > The request was well-formed but was unable to be followed due to semantic errors.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `423 Locked (WebDAV)`
 
@@ -714,7 +716,7 @@ The 423 (Locked) status code means the source or destination resource of a metho
 > The resource that is being accessed is locked.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `424 Failed Dependency (WebDAV)`
 
@@ -725,7 +727,7 @@ The 424 (Failed Dependency) status code means that the method could not be perfo
 > The request failed due to failure of a previous request (e.g. a PROPPATCH).
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `425 Reserved for WebDAV`
 
@@ -736,7 +738,7 @@ Slein, J., Whitehead, E.J., et al., "WebDAV Advanced Collections Protocol",  Wor
 > Defined in drafts of "WebDAV Advanced Collections Protocol", but not present in "Web Distributed Authoring and Versioning (WebDAV) Ordered Collections Protocol".
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `426 Upgrade Required`
 
@@ -747,7 +749,7 @@ Reliable, interoperable negotiation of Upgrade features requires an unambiguous 
 > The client should switch to a different protocol such as TLS/1.0.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `428 Precondition Required`
 
@@ -764,7 +766,7 @@ The 428 status code is optional; clients cannot rely upon its use to prevent "lo
 > The origin server requires the request to be conditional. Intended to prevent "the "lost update" problem, where a client GETs a resource's state, modifies it, and PUTs it back to the server, when meanwhile a third party has modified the state on the server, leading to a conflict.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `429 Too Many Requests`
 
@@ -781,7 +783,7 @@ Therefore, servers are not required to use the 429 status code; when limiting re
 > The user has sent too many requests in a given amount of time. Intended for use with rate limiting schemes.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `431 Request Header Fields Too Large`
 
@@ -796,7 +798,7 @@ Servers are not required to use the 431 status code; when under attack, it may b
 > The server is unwilling to process the request because either an individual header field, or all the header fields collectively, are too large.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `444 No Response (Nginx)`
 
@@ -805,7 +807,7 @@ Servers are not required to use the 431 status code; when under attack, it may b
 > An Nginx HTTP server extension. The server returns no information to the client and closes the connection (useful as a deterrent for malware).
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `449 Retry With (Microsoft)`
 
@@ -814,7 +816,7 @@ Servers are not required to use the 431 status code; when under attack, it may b
 > A Microsoft extension. The request should be retried after performing the appropriate action.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `450 Blocked by Windows Parental Controls (Microsoft)`
 
@@ -823,7 +825,7 @@ Servers are not required to use the 431 status code; when under attack, it may b
 > A Microsoft extension. This error is given when Windows Parental Controls are turned on and are blocking access to the given webpage.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `451 Unavailable For Legal Reasons`
 
@@ -832,7 +834,7 @@ Servers are not required to use the 431 status code; when under attack, it may b
 > Intended to be used when resource access is denied for legal reasons, e.g. censorship or government-mandated blocked access. A reference to the 1953 dystopian novel Fahrenheit 451, where books are outlawed, and the autoignition temperature of paper, 451°F.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `499 Client Closed Request (Nginx)`
 
@@ -861,7 +863,7 @@ The server encountered an unexpected condition which prevented it from fulfillin
 > The general catch-all error when the server-side throws an exception.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `501 Not Implemented`
 
@@ -872,7 +874,7 @@ The server does not support the functionality required to fulfill the request. T
 > The server either does not recognise the request method, or it lacks the ability to fulfill the request.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `502 Bad Gateway`
 
@@ -883,7 +885,7 @@ The server, while acting as a gateway or proxy, received an invalid response fro
 > The server was acting as a gateway or proxy and received an invalid response from the upstream server.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `503 Service Unavailable`
 
@@ -896,7 +898,7 @@ The server is currently unable to handle the request due to a temporary overload
 > The server is currently unavailable (because it is overloaded or down for maintenance). Generally, this is a temporary state.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `504 Gateway Timeout`
 
@@ -909,7 +911,7 @@ The server, while acting as a gateway or proxy, did not receive a timely respons
 > The server was acting as a gateway or proxy and did not receive a timely response from the upstream server.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `505 HTTP Version Not Supported`
 
@@ -920,7 +922,7 @@ The server does not support, or refuses to support, the HTTP protocol version th
 > The server does not support the HTTP protocol version used in the request.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `506 Variant Also Negotiates (Experimental)`
 
@@ -931,7 +933,7 @@ The 506 status code indicates that the server has an internal configuration erro
 > Transparent content negotiation for the request results in a circular reference.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `507 Insufficient Storage (WebDAV)`
 
@@ -942,7 +944,7 @@ The 507 (Insufficient Storage) status code means the method could not be perform
 > The server is unable to store the representation needed to complete the request.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `508 Loop Detected (WebDAV)`
 
@@ -953,7 +955,7 @@ The 508 (Loop Detected) status code indicates that the server terminated an oper
 > The server detected an infinite loop while processing the request (sent in lieu of 208).
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `509 Bandwidth Limit Exceeded (Apache)`
 
@@ -962,7 +964,7 @@ The 508 (Loop Detected) status code indicates that the server terminated an oper
 > This status code, while used by many servers, is not specified in any RFCs.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `510 Not Extended`
 
@@ -975,7 +977,7 @@ If the 510 response contains information about extensions that were not present 
 > Further extensions to the request are required for the server to fulfill it.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `511 Network Authentication Required`
 
@@ -1006,7 +1008,7 @@ Also, note that captive portals using this status code on an SSL or TLS connecti
 > The client needs to authenticate to gain network access. Intended for use by intercepting proxies used to control access to the network (e.g., "captive portals" used to require agreement to Terms of Service before granting full Internet access via a Wi-Fi hotspot).
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `598 Network read timeout error`
 
@@ -1015,7 +1017,7 @@ Also, note that captive portals using this status code on an SSL or TLS connecti
 > This status code is not specified in any RFCs, but is used by some HTTP proxies to signal a network read timeout behind the proxy to a client in front of the proxy.
 
 
-[:arrow_up: Table of contents](#top)
+[:top: Table of contents](#top)
 
 ### `599 Network connect timeout error`
 
@@ -1024,13 +1026,15 @@ Also, note that captive portals using this status code on an SSL or TLS connecti
 > This status code is not specified in any RFCs, but is used by some HTTP proxies to signal a network connect timeout behind the proxy to a client in front of the proxy.
 <br>
 
-**"Top 10"** HTTP Status Code.  More REST service-specific information is contained in the entry.
+:star: **"Top 10"** HTTP Status Code.  More REST service-specific information is contained in the entry.
+
+[:arrow_left: Idempotence](./Idempotence)
 
 ---
 
+[![Creative Commons License](http://i.creativecommons.org/l/by-sa/4.0/88x31.png)](http://creativecommons.org/licenses/by-sa/4.0/)
 This work by [RestApiTutorial.com](http://www.restapitutorial.com/) is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
 
-[REST API Tutorial](http://www.restapitutorial.com)
 
 ---
 
