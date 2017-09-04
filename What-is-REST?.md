@@ -1,4 +1,4 @@
-# What Is REST?
+> The REST architectural style describes six constraints.  These constraints, applied to the architecture, were originally communicated by Roy Fielding in his doctoral dissertation (see http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) and defines the basis of RESTful-style.
 
 [Quick Tips :arrow_right:](restquicktips.md)
 
@@ -6,24 +6,20 @@
 
 <!-- toc -->
 
-- [Uniform Interface](#uniform-interface)
-  * [Resource-Based](#resource-based)
-  * [Manipulation of Resources Through Representations](#manipulation-of-resources-through-representations)
-  * [Self-descriptive Messages](#self-descriptive-messages)
-  * [Hypermedia as the Engine of Application State (HATEOAS)](#hypermedia-as-the-engine-of-application-state-hateoas)
-- [Stateless](#stateless)
-- [Cacheable](#cacheable)
-- [Client-Server](#client-server)
-- [Layered System](#layered-system)
-- [[Code on Demand (optional)]](#code-on-demand-optional)
+- [1. Uniform Interface](#1-uniform-interface)
+  * [1.1. Resource-Based](#11-resource-based)
+  * [1.2. Manipulation of Resources Through Representations](#12-manipulation-of-resources-through-representations)
+  * [1.3. Self-descriptive Messages](#13-self-descriptive-messages)
+  * [1.4. Hypermedia as the Engine of Application State (HATEOAS)](#14-hypermedia-as-the-engine-of-application-state-hateoas)
+- [2. Stateless](#2-stateless)
+- [3. Cacheable](#3-cacheable)
+- [4. Client-Server](#4-client-server)
+- [5. Layered System](#5-layered-system)
+- [6. Code on Demand (optional)](#6-code-on-demand-optional)
 
 <!-- tocstop -->
 
 <!-- tocend -->
-
-
-The REST architectural style describes six constraints.  These constraints, applied to the architecture, were originally communicated by Roy Fielding in his doctoral dissertation (see http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) and defines the basis of RESTful-style.
-
 
 ## 1. Uniform Interface
 
