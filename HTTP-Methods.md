@@ -1,6 +1,6 @@
-[:arrow_left: Quick-Tips](restquicktips.md)
+[:arrow_left: Quick-Tips](REST-Quick-Tips)
 |
-[Resource Naming :arrow_right:](restfulresourcenaming.md)
+[Resource Naming :arrow_right:](Resource-Naming)
 
 The HTTP verbs comprise a major portion of our “uniform interface” constraint and provide us the action counterpart to the noun-based resource.  The primary or most-commonly-used HTTP verbs (or methods, as they are properly called) are POST, GET, PUT, PATCH, and DELETE.  These correspond to create, read, update, and delete (or CRUD) operations, respectively.  There are a number of other verbs, too, but are utilized less frequently.  Of those less-frequent methods, OPTIONS and HEAD are used more often than others.
 
@@ -94,9 +94,9 @@ There is a caveat about DELETE idempotence, however.  Calling DELETE on a resour
 * _DELETE http://www.example.com/bucket/sample_
 
 
-[:arrow_left: Quick-Tips](restquicktips.md)
+[:arrow_left: Quick-Tips](REST-Quick-Tips)
 |
-[Resource Naming :arrow_right:](restfulresourcenaming.md)
+[Resource Naming :arrow_right:](Resource-Naming)
 
 ---
 
