@@ -26,7 +26,7 @@
 [icon-home-25-image]: ./img/img-home-25.png
 [ref-http-status-codes-url]: ./HTTP-Status-Codes
 [ref-mda-guide-url]: ./Ref:-MDA-Guide-rev.-2.0
-[ref-rest-tutorial-url]: ./What-is-REST?
+[ref-rest-tutorial-url]: ./What-is-REST%3F
 [repo-epics-url]: /commonality/archetypes/projects
 [repo-issues-url]: /commonality/archetypes/issues
 [repo-issues-feat-url]: /commonality/archetypes/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+Feature%22
