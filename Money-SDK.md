@@ -12,24 +12,24 @@
 - [Explore other business archetype patterns](#explore-other-business-archetype-patterns)
 - [`Currency`](#currency)
   * [`getCurrencies`](#getcurrencies)
-      - [Usage and SDK Samples](#usage-and-sdk-samples)
+    + [Usage and SDK Samples](#usage-and-sdk-samples)
     + [Parameters](#parameters)
     + [Responses](#responses)
-      - [Status: 200 - OK](#status-200---ok)
+    + [Status: 200 - OK](#status-200---ok)
   * [`getCurrencyByAlphabeticCode`](#getcurrencybyalphabeticcode)
-      - [Usage and SDK Samples](#usage-and-sdk-samples)
+    + [Usage and SDK Samples](#usage-and-sdk-samples)
     + [Parameters](#parameters-1)
     + [Responses](#responses-1)
-      - [Status: 200 - OK](#status-200---ok)
+    + [Status: 200 - OK](#status-200---ok)
 - [`Payment`](#payment)
   * [`getPayments`](#getpayments)
-      - [Usage and SDK Samples](#usage-and-sdk-samples-1)
+    + [Usage and SDK Samples](#usage-and-sdk-samples-1)
     + [Parameters](#parameters-2)
     + [Responses](#responses-2)
-      - [Status: 200 - OK](#status-200---ok-1)
+    + [Status: 200 - OK](#status-200---ok-1)
 - [`PaymentMethod`](#paymentmethod)
   * [`getPaymentMethods`](#getpaymentmethods)
-      - [Usage and SDK Samples](#usage-and-sdk-samples-2)
+    + [Usage and SDK Samples](#usage-and-sdk-samples-2)
     + [Parameters](#parameters-3)
     + [Responses](#responses-3)
     + [Status: 200 - OK](#status-200---ok-2)
@@ -89,7 +89,7 @@ At present, there are two fundamentally different types of currency -- those tha
 GET /currencies
 ```
 
-##### Usage and SDK Samples
+#### Usage and SDK Samples
 
 __Curl__
 
@@ -288,7 +288,7 @@ except ApiException as e:
 GET /currencies/{alphabetic-code}
 ```
 
-##### Usage and SDK Samples
+#### Usage and SDK Samples
 
 __Curl__
 
@@ -497,7 +497,7 @@ Path parameters
 GET /payments
 ```
 
-##### Usage and SDK Samples
+#### Usage and SDK Samples
 
 __Curl__
 
@@ -709,7 +709,7 @@ except ApiException as e:
 GET /payment-methods
 ```
 
-##### Usage and SDK Samples
+#### Usage and SDK Samples
 
 __Curl__
 
