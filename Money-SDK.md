@@ -1,15 +1,12 @@
 ![Business archetypes logo][logo-commonalaxy-image]
 
 # `Money` ⍟ API and SDK Documentation <small>v1.0.0</small>
-
+> The `Money` archetype represents an amount of a specific `Currency`.
 
 ## Table of contents
 
 <!-- toc -->
 
-- [`Money`](#money)
-- [`Currency`](#currency)
-- [`Payment` and `PaymentMethod`](#payment-and-paymentmethod)
 - [Standards compliance](#standards-compliance)
 - [Business archetypes defined](#business-archetypes-defined)
 - [Explore other business archetype patterns](#explore-other-business-archetype-patterns)
@@ -30,7 +27,7 @@
     + [Parameters](#parameters-2)
     + [Responses](#responses-2)
       - [Status: 200 - OK](#status-200---ok-2)
-- [``PaymentMethod``](#paymentmethod)
+- [`PaymentMethod`](#paymentmethod)
   * [`getPaymentMethods`](#getpaymentmethods)
       - [Usage and SDK Samples](#usage-and-sdk-samples-3)
     + [Parameters](#parameters-3)
@@ -42,36 +39,6 @@
 <!-- tocend -->
 
 ---
-
-## `Money`
-> The `Money` archetype represents an amount of a specific `Currency`.
-
-## `Currency`
-> `Currency` implements `Metric` and is `acceptedIn` one or more `Locales`. `Currency's` unique identifier is its `alphabeticCode`.
-
-At present, there are two fundamentally different types of currency -- those that are specified by ISO and those that are not.
-
-1. **`IsoCurrency`** represents a type of `Currency` with [ISO 4217](https://www.iso.org/iso-4217-currency-codes.html) definitions for
-
-  - `name`,
-  - `alphabeticCode`, and
-  - `numericCode`.
-
-2. **`NonIsoCurrency`** represents a type of `Currency` that is _not_ defined in any ISO specification. These types of currency might unrecognized or arbitrary "rewards," like American Airlines AAdvantage Miles.
-
-## `Payment` and `PaymentMethod`
-> The `Payment` archetype represents `Money` paid by one `Party` to another in return for goods or services. A `PaymentMethod` is a medium by which `Money` is transferred.
-
-`PaymentMethods` include (but are not limited to):
-
-* `PaymentCard`
-* `CreditCard`
-* `DebitCard`
-* `GiftCard`
-* `Donation`
-* `Cash`
-* `DigitalCurrency`
-* `Check`
 
 ## Standards compliance
 
@@ -102,6 +69,17 @@ http://api.swindle.net/archetypes/v1/schemas/quantities/quantities.yaml
 ---
 
 ## `Currency`
+> `Currency` implements `Metric` and is `acceptedIn` one or more `Locales`. `Currency's` unique identifier is its `alphabeticCode`.
+
+At present, there are two fundamentally different types of currency -- those that are specified by ISO and those that are not.
+
+1. **`IsoCurrency`** represents a type of `Currency` with [ISO 4217](https://www.iso.org/iso-4217-currency-codes.html) definitions for
+
+  - `name`,
+  - `alphabeticCode`, and
+  - `numericCode`.
+
+2. **`NonIsoCurrency`** represents a type of `Currency` that is _not_ defined in any ISO specification. These types of currency might unrecognized or arbitrary "rewards," like American Airlines AAdvantage Miles.
 
 ### `getCurrencies`
 > Retrieve all currencies.
@@ -510,6 +488,7 @@ Path parameters
 ***
 
 ## `Payment`
+> The `Payment` archetype represents `Money` paid by one `Party` to another in return for goods or services.
 
 ### `getPayments`
 > Retrieve all payments.
@@ -708,7 +687,20 @@ except ApiException as e:
 
 ***
 
-## ``PaymentMethod``
+## `PaymentMethod`
+>  A `PaymentMethod` is a medium by which `Money` is transferred.
+
+`PaymentMethods` include (but are not limited to):
+
+* `PaymentCard`
+* `CreditCard`
+* `DebitCard`
+* `GiftCard`
+* `Donation`
+* `Cash`
+* `DigitalCurrency`
+* `Check`
+
 
 ### `getPaymentMethods`
 > Retrieve all payment method types.
