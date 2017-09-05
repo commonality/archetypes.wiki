@@ -3,6 +3,7 @@
 ### APIs and SDKs `(v1.0.0)`
 
 1. [`Party`][sdk-party-url]: an identifiable, addressable entity that may have a legal status and that normally has autonomous control over (at least some of) its actions.
+1. [`Money`][sdk-money-url]: represents an amount of a specific `Currency`.
 
 ### Tools
 
@@ -32,6 +33,7 @@
 [repo-issues-feat-url]: /commonality/archetypes/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+Feature%22
 [repo-issues-defect-url]: /commonality/archetypes/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+Defect%22
 [repo-mvps-url]: /commonality/archetypes/milestones?direction=desc&sort=due_date&state=open
+[sdk-money-url]: ./Money-SDK
 [sdk-party-url]: ./Party-SDK
 [tools-swagger-codegen-servers-url]: ./Tools:-swagger-codegen-servers-compared
 [wiki-home-url]: ./Home
