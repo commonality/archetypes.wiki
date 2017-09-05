@@ -275,7 +275,7 @@ except ApiException as e:
 
 #### Responses
 
-##### Status: 200 - OK
+#### Status: 200 - OK
 
 * [Schema](#responses-getcurrencies-200-schema)
 
@@ -481,7 +481,7 @@ Path parameters
 
 #### Responses
 
-##### Status: 200 - OK
+#### Status: 200 - OK
 
 * [Schema](#responses-getcurrencybyalphabeticcode-200-schema)
 
@@ -681,7 +681,7 @@ except ApiException as e:
 
 #### Responses
 
-##### Status: 200 - OK
+#### Status: 200 - OK
 
 * [Schema](#responses-getpayments-200-schema)
 
