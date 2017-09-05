@@ -1,6 +1,6 @@
 ![Business archetypes logo][logo-commonalaxy-image]
 
-# `Party` API and SDK Documentation <small>v1.0.0</small>
+# `Party` ⍟ API and SDK Documentation <small>v1.0.0</small>
 > The `Party` archetype represents an identifiable, addressable entity that may have a legal status and that normally has autonomous control over (at least some of) its actions.
 
 ## Table of contents
