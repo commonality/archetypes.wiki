@@ -1,6 +1,6 @@
 ![Business archetypes logo][logo-commonalaxy-image]
 
-# `Money` ⍟ API and SDK Documentation <small>v1.0.0</small>
+# `Money` API and SDK Documentation  <small> ⍟ v1.0.0</small>
 > The `Money` archetype represents an amount of a specific `Currency`.
 
 ## Table of contents
